@@ -1,0 +1,36 @@
+
+
+.crimson {
+    color: #DC143C;
+}
+.green {
+    color: #008000;
+}
+.maize {
+    color: #FFCB05;
+}
+.red {
+    color: #FF0000;
+}
+.burnt-orange {
+    color: #BF5700
+}
+#yes {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#no {
+    background-color: crimson;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
